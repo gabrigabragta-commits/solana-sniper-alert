@@ -1,4 +1,4 @@
-name: Solana Sniper Alert
+name: Solana Sniper Alert 
 
 on:
   workflow_dispatch:
